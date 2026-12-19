@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <!-- ANIMATED HEADER -->
@@ -184,4 +184,3 @@ I'm always interested in technology, learning, building projects, and connecting
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2477B5,100:0D1117&height=120&section=footer" width="100%"/>
 
 </div>
-```
